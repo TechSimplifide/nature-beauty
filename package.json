@@ -1,0 +1,10 @@
+{
+  "name": "nature-spa-week5",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "npx --yes serve -s .",
+    "test": "node --test"
+  }
+}
